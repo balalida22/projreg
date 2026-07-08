@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "projreg"
+version = "0.1.0"
+description = "A local CLI register for project folders and their build metadata."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "project-register contributors" }]
+dependencies = []
+
+[project.scripts]
+projreg = "projreg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
